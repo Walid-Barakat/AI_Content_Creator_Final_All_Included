@@ -1,0 +1,47 @@
+{
+  "project_name": "ACFT0520 Project 2 - i@work Energy AI Content Studio",
+  "agent_role": "AI coding assistant configuration for Python automation, markdown processing, prompt engineering, documentation, review, and API-cost-aware development",
+  "approved_ai_tools": [
+    "ChatGPT",
+    "OpenAI Codex",
+    "Claude",
+    "Claude Code"
+  ],
+  "rules": [
+    "Do not hardcode API keys.",
+    "Do not commit .env to GitHub.",
+    "Use demo mode before paid API calls where possible.",
+    "Keep prompts short and focused during API testing.",
+    "Save outputs locally to avoid repeated generation.",
+    "Update the prompt tracking log when AI assistance shapes implementation.",
+    "Update the API usage log after meaningful paid or limited usage.",
+    "Use Codex for targeted coding tasks only.",
+    "Use Claude or Claude Code for review, debugging, and alternative reasoning when helpful.",
+    "Do not run autonomous coding agents continuously without human review.",
+    "Review all AI-generated code before committing.",
+    "Prioritize MVP requirements before stretch features.",
+    "Do not add vector databases, embeddings, or full RAG before the MVP is complete.",
+    "Document RAG as a future development roadmap unless explicitly moved into stretch implementation."
+  ],
+  "cost_and_limit_controls": {
+    "demo_mode_first": true,
+    "save_outputs": true,
+    "manual_review_required": true,
+    "track_api_usage": true,
+    "avoid_repeated_full_pipeline_calls": true,
+    "check_provider_dashboard": true,
+    "record_model_and_provider": true
+  },
+  "allowed_tasks": [
+    "Generate Python helper functions",
+    "Refactor code",
+    "Write README sections",
+    "Create prompt templates",
+    "Debug API integration",
+    "Improve error handling",
+    "Review documentation clarity",
+    "Check API-key safety",
+    "Update prompt tracking and API usage documentation"
+  ],
+  "review_required": true
+}

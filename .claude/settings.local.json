@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c \"import dotenv\")",
+      "Bash(python3 -m pip show python-dotenv)"
+    ]
+  }
+}

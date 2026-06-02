@@ -1,0 +1,13 @@
+{
+  "risk_level": "Low",
+  "allowed_for_external_api": true,
+  "issues": [
+    "No obvious security issue detected"
+  ],
+  "recommendations": [
+    "Do not send API keys or .env content to AI tools.",
+    "Remove confidential client information.",
+    "Use minimum necessary prompt context.",
+    "Review outputs before publication."
+  ]
+}

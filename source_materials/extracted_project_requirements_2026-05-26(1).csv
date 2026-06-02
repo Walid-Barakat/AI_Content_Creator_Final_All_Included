@@ -1,0 +1,12 @@
+ID,Category,Requirement_or_Clarification,Priority,Evidence_Timestamp,Action_For_Project
+R-0526-01,Presentation,"Prepare a concise elevator pitch answering who you are, your personal connection to the project/problem, and why you are the right person to solve it.",Required,00:04:10–00:06:23,Add these three questions to the presentation opening or speaker notes.
+R-0526-02,Presentation,Keep the elevator pitch short; one phrase per question is enough.,Required,00:07:11–00:07:36,Avoid long backstory; use concise personal framing.
+R-0526-03,Support,Optional project check-ins are available during breakout rooms.,Optional,00:29:18–00:30:54,Request a check-in only if project help/review is needed.
+R-0526-04,Support,Students who do not need a check-in can write on Slack or continue working independently.,Clarification,00:30:36–00:30:49,Use Slack to communicate check-in needs/status.
+R-0526-05,Evaluation,"On Saturday morning, students will walk the instructor through the entire project.",Required,00:30:59–00:31:13,Prepare a full project walkthrough/demo flow.
+R-0526-06,Evaluation,"On Saturday afternoon, students will present the project to the class.",Required,00:31:13–00:31:23,Prepare class-facing presentation and demo.
+R-0526-07,Presentation artifact,A PowerPoint/PPTX-style deck is requested/preferred.,Strongly expected,00:31:25–00:31:46,Create a presentation deck unless otherwise instructed.
+R-0526-08,Kanban/Trello,Trello/Kanban updates do not need to be sent live during the build; final screenshots/evidence and discussion are acceptable.,Clarification,00:32:06–00:32:33,Collect final Kanban evidence; no need for live updates.
+R-0526-09,Kanban/Trello,Be ready to explain whether Kanban was helpful and how the experience felt.,Required for discussion,00:32:27–00:32:33,Prepare a short reflection on project management process.
+R-0526-10,Presentation timing,The project presentation is about eight minutes and the instructor will stop presenters to keep time.,Required,00:32:51–00:33:15,Rehearse and timebox the presentation to approximately 8 minutes.
+R-0526-11,Schedule,"The evaluation/presentation is on Saturday according to the schedule, not next week Tuesday.",Clarification,00:33:15–00:33:40,Plan final preparation around Saturday.

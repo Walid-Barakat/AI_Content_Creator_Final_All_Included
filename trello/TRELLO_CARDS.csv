@@ -1,0 +1,9 @@
+List,Card Title,Requirement ID,Checklist
+Backlog,Update prompt tracking log,FR-011,"ChatGPT; Codex; Claude; Claude Code; human review"
+Backlog,Add API cost and limit monitoring,FR-013,"provider; model; estimated tokens; cost check; limit note"
+Backlog,Add RAG development roadmap,FR-014,"markdown retrieval; embeddings; vector database; full RAG; source approval"
+Ready,Integrate meeting-derived requirements into requirements traceability,MR-001,"Add meeting register; map to evaluation criteria; update PROJECT_REQUIREMENTS.md"
+Ready,Create final PPTX presentation deck,MR-002,"Use presentation outline; include elevator pitch; include demo and Kanban segment"
+Ready,Push repository to GitHub with meaningful commits,MR-003,"Commit by feature; verify README; verify .env is ignored"
+Ready,Confirm Slack presentation schedule and deadline,MR-004,"Check Slack; confirm slot; record notes if needed"
+Testing,Update API usage log after real API calls,MR-005,"Record provider; model; estimated tokens; dashboard check"

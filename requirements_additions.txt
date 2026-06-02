@@ -1,0 +1,13 @@
+# Add these to requirements.txt if not already included
+
+streamlit
+anthropic
+openai
+python-dotenv
+
+# Optional full RAG extras
+chromadb
+sentence-transformers
+
+# Optional writing-quality package for future grammar/style extension
+textstat
